@@ -1,0 +1,6 @@
+# Accepted gitleaks findings. Each line is a finding fingerprint
+# (commit:file:rule:line) that has been checked and is not a real secret.
+#
+# a1d12f8 (2 Apr 2026): curl example in the removed ai-dev-orchestrator README
+# uses the placeholder token "replace-me". The service was removed in 82feac1.
+a1d12f8db1567ee360fb2fc14c634f317c569853:services/ai-dev-orchestrator/README.md:curl-auth-header:48
