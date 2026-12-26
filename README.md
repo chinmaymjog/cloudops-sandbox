@@ -71,6 +71,7 @@ Open `https://grafana.127.0.0.1.nip.io` (and the other URLs above). The
 certificate warning is expected with nip.io.
 
 - WUD and Pi-hole return `404` for ~30 seconds, until their first health check passes.
+- WUD asks you to sign in with `WUD_ADMIN_USER` and `WUD_ADMIN_PASSWORD`. If your `.env` predates WUD 9, add both and set `WUD_TAG` to the value in `.env.template`; without the password, WUD 9 exits at start.
 - n8n or Grafana stuck `Restarting` with `password authentication failed` in `docker logs`: step 2 was skipped. Run it; they recover on their own.
 
 Remote VM or your own domain: [docs/access-modes.md](docs/access-modes.md).
