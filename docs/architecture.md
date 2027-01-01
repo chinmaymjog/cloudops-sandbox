@@ -17,9 +17,7 @@
   if a script is clearly simpler than the commands it replaces.
 - **Traefik with wildcard hosts**, not a port per tool: one way to reach
   everything, on a laptop or a VM.
-- **Two branches, one flow.** `main` is a starter set for new users;
-  `advanced` adds the Cloudflare Tunnel (for running behind NAT/CGNAT with
-  no open ports) and the stacks the owner uses.
+- **A starter set.** Only `main`, with the stacks a new user is likely to want.
 
 ## Rough edges
 
