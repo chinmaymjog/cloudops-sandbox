@@ -21,6 +21,3 @@ Set `APP_DOMAIN=<VM_PUBLIC_IP>.nip.io` and open ports 80 and 443 on the VM.
 2. In `stacks/traefik/conf/traefik.yml`: set your email under
    `certificatesResolvers.myresolver.acme.email`.
 3. DNS: add `*.lab.yourdomain.com` pointing at `127.0.0.1` (laptop) or the VM's IP.
-
-Behind NAT with no open ports? Mode D (Cloudflare Tunnel) is on the
-[`advanced`](https://github.com/chinmaymjog/cloudops-sandbox/tree/advanced) branch.

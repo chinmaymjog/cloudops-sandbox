@@ -24,10 +24,7 @@ graph LR
 | `wud` | `https://wud.<APP_DOMAIN>` |
 | `pi-hole` | `https://pihole.<APP_DOMAIN>/admin/` |
 
-`make up` starts all of them (the `STACKS` line in the `Makefile`). More
-stacks and a Cloudflare Tunnel live on the
-[`advanced`](https://github.com/chinmaymjog/cloudops-sandbox/tree/advanced)
-branch — same flow.
+`make up` starts all of them (the `STACKS` line in the `Makefile`).
 
 Needs: macOS or Linux, Docker with `docker compose`, `git`, `make`, `openssl`.
 
